@@ -11,6 +11,7 @@
   #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px;z-index:5;transition:opacity .6s;
     background:linear-gradient(180deg,rgba(11,17,28,.58),rgba(11,17,28,.88)),url("docs/apercu.jpg") center top/cover no-repeat,#0B111C}
   #boot.gone{opacity:0;pointer-events:none}
+  #boot .card{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:520px;padding:26px 28px;border-radius:18px;background:rgba(11,17,28,.86);border:1px solid #1F2A3A;box-shadow:0 30px 80px -20px rgba(0,0,0,.8);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
   #boot .tag{font:600 11px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.18em;color:#5FD3B0;border:1px solid rgba(95,211,176,.4);border-radius:999px;padding:5px 12px}
   #boot b{color:#E6EDF3;font-size:20px}
   #boot p{margin:0;max-width:460px;color:#C5D0DC;line-height:1.5;font-size:15px}
@@ -20,7 +21,7 @@
 </style>
 </head>
 <body>
-<div id="boot"><span class="tag">APERÇU</span><b>🚁 Démarrage du planificateur…</b><p>Voici à quoi ça ressemble. L’appli interactive se charge : Python démarre directement dans ton navigateur, compte 20 à 40 secondes la première fois, quasi instantané ensuite.</p><div class="bar"><i id="bootbar"></i></div><div class="step" id="bootstep">Téléchargement de Python…</div></div>
+<div id="boot"><div class="card"><span class="tag">APERÇU</span><b>🚁 Démarrage du planificateur…</b><p>Voici à quoi ça ressemble. L’appli interactive se charge : Python démarre directement dans ton navigateur, compte 20 à 40 secondes la première fois, quasi instantané ensuite.</p><div class="bar"><i id="bootbar"></i></div><div class="step" id="bootstep">Téléchargement de Python…</div></div></div>
 <div id="root"></div>
 <script type="module">
 import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
