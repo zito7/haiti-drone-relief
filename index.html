@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drones de secours pour Haïti · Lenz Joseph</title>
+<meta name="description" content="Jusqu'où un drone médical peut-il livrer en Haïti, avec le vrai relief et le vent ? Démo qui tourne entièrement dans ton navigateur.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css">
+<style>
+  html,body{margin:0;background:#0B111C;color:#E6EDF3;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+  #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px;z-index:5;transition:opacity .5s}
+  #boot.gone{opacity:0;pointer-events:none}
+  .ring{width:56px;height:56px;border-radius:50%;border:3px solid #1F2A3A;border-top-color:#FF8A3D;animation:sp 1s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  #boot p{margin:0;max-width:440px;color:#9DA9B7;line-height:1.5;font-size:15px}
+  #boot b{color:#E6EDF3;font-size:18px}
+</style>
+</head>
+<body>
+<div id="boot"><div class="ring"></div><b>🚁 Démarrage du planificateur…</b><p>Python tourne directement dans ton navigateur (WebAssembly). Le premier chargement prend 20 à 40 secondes, les suivants sont quasi instantanés.</p></div>
+<div id="root"></div>
+<script type="module">
+import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
+const f = (p) => ({ url: "./" + p });
+mount({
+  requirements: ["plotly", "scipy"],
+  entrypoint: "streamlit_app.py",
+  files: {
+    "streamlit_app.py": f("streamlit_app.py"),
+    ".streamlit/config.toml": f(".streamlit/config.toml"),
+    "haiti_drone/__init__.py": f("src/haiti_drone/__init__.py"),
+    "haiti_drone/physics.py": f("src/haiti_drone/physics.py"),
+    "haiti_drone/planner.py": f("src/haiti_drone/planner.py"),
+    "data/haiti_grid.npz": f("data/haiti_grid.npz"),
+    "data/towns.json": f("data/towns.json"),
+  },
+}, document.getElementById("root"));
+const boot = document.getElementById("boot");
+const obs = new MutationObserver(() => {
+  if (document.querySelector('[data-testid="stApp"] h1')) { boot.classList.add("gone"); obs.disconnect(); }
+});
+obs.observe(document.body, { childList: true, subtree: true });
+</script>
+</body>
+</html>
