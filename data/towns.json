@@ -1,0 +1,692 @@
+[
+{
+"name": "Port-au-Prince",
+"lat": 18.54349,
+"lon": -72.33881,
+"pop": 1234742
+},
+{
+"name": "Carrefour",
+"lat": 18.53333,
+"lon": -72.4,
+"pop": 511345
+},
+{
+"name": "Delmas",
+"lat": 18.54478,
+"lon": -72.30036,
+"pop": 395260
+},
+{
+"name": "Pétionville",
+"lat": 18.5125,
+"lon": -72.28528,
+"pop": 376834
+},
+{
+"name": "Port-de-Paix",
+"lat": 19.93984,
+"lon": -72.83037,
+"pop": 306217
+},
+{
+"name": "Saint-Marc",
+"lat": 19.11136,
+"lon": -72.70078,
+"pop": 266642
+},
+{
+"name": "Cité Soleil",
+"lat": 18.58028,
+"lon": -72.33806,
+"pop": 265072
+},
+{
+"name": "Croix-des-Bouquets",
+"lat": 18.57677,
+"lon": -72.22625,
+"pop": 229127
+},
+{
+"name": "Dessalines",
+"lat": 19.26177,
+"lon": -72.51611,
+"pop": 181903
+},
+{
+"name": "Jacmel",
+"lat": 18.23569,
+"lon": -72.53686,
+"pop": 137966
+},
+{
+"name": "Cap-Haïtien",
+"lat": 19.75938,
+"lon": -72.19815,
+"pop": 134815
+},
+{
+"name": "Léogâne",
+"lat": 18.5111,
+"lon": -72.63343,
+"pop": 134190
+},
+{
+"name": "Arcahaie",
+"lat": 18.77019,
+"lon": -72.51226,
+"pop": 130306
+},
+{
+"name": "Les Cayes",
+"lat": 18.19199,
+"lon": -73.74948,
+"pop": 125799
+},
+{
+"name": "Tigwav",
+"lat": 18.43117,
+"lon": -72.86521,
+"pop": 117504
+},
+{
+"name": "Jérémie",
+"lat": 18.65,
+"lon": -74.11667,
+"pop": 97503
+},
+{
+"name": "Saint-Michel de l'Atalaye",
+"lat": 19.37084,
+"lon": -72.33472,
+"pop": 95216
+},
+{
+"name": "Miragoâne",
+"lat": 18.44599,
+"lon": -73.08957,
+"pop": 89202
+},
+{
+"name": "Gonaïves",
+"lat": 19.44755,
+"lon": -72.68928,
+"pop": 84961
+},
+{
+"name": "Thomazeau",
+"lat": 18.65297,
+"lon": -72.09391,
+"pop": 52017
+},
+{
+"name": "Grangwav",
+"lat": 18.4259,
+"lon": -72.76995,
+"pop": 49288
+},
+{
+"name": "Verrettes",
+"lat": 19.0505,
+"lon": -72.46585,
+"pop": 48724
+},
+{
+"name": "Kenscoff",
+"lat": 18.44773,
+"lon": -72.28398,
+"pop": 42175
+},
+{
+"name": "Saint-Raphaël",
+"lat": 19.43877,
+"lon": -72.1991,
+"pop": 37739
+},
+{
+"name": "Ti Port-de-Paix",
+"lat": 19.93333,
+"lon": -72.83333,
+"pop": 34657
+},
+{
+"name": "Lenbe",
+"lat": 19.70603,
+"lon": -72.40336,
+"pop": 32645
+},
+{
+"name": "Gressier",
+"lat": 18.54091,
+"lon": -72.52679,
+"pop": 25947
+},
+{
+"name": "Terrier Rouge",
+"lat": 19.63634,
+"lon": -71.95483,
+"pop": 21328
+},
+{
+"name": "Hinche",
+"lat": 19.1409,
+"lon": -72.01194,
+"pop": 18590
+},
+{
+"name": "Fond Parisien",
+"lat": 18.50547,
+"lon": -71.98122,
+"pop": 18256
+},
+{
+"name": "Grand Gosier",
+"lat": 18.18543,
+"lon": -71.9182,
+"pop": 17059
+},
+{
+"name": "Désarmes",
+"lat": 18.99345,
+"lon": -72.39058,
+"pop": 15594
+},
+{
+"name": "Saint-Louis du Nord",
+"lat": 19.93397,
+"lon": -72.72138,
+"pop": 11849
+},
+{
+"name": "Fort Liberté",
+"lat": 19.66254,
+"lon": -71.8351,
+"pop": 11465
+},
+{
+"name": "Trou du Nord",
+"lat": 19.61668,
+"lon": -72.02442,
+"pop": 10569
+},
+{
+"name": "Ouanaminthe",
+"lat": 19.54934,
+"lon": -71.72475,
+"pop": 10118
+},
+{
+"name": "Sassier",
+"lat": 18.58336,
+"lon": -74.11833,
+"pop": 10000
+},
+{
+"name": "Mirebalais",
+"lat": 18.83455,
+"lon": -72.1048,
+"pop": 9082
+},
+{
+"name": "Grande Rivière du Nord",
+"lat": 19.57744,
+"lon": -72.16872,
+"pop": 8836
+},
+{
+"name": "Les Anglais",
+"lat": 18.3054,
+"lon": -74.21968,
+"pop": 8247
+},
+{
+"name": "Lascahobas",
+"lat": 18.83047,
+"lon": -71.93563,
+"pop": 7574
+},
+{
+"name": "Cornillon",
+"lat": 18.67546,
+"lon": -71.95271,
+"pop": 7572
+},
+{
+"name": "Gros Morne",
+"lat": 19.6708,
+"lon": -72.67808,
+"pop": 7294
+},
+{
+"name": "Anse à Galets",
+"lat": 18.83449,
+"lon": -72.86644,
+"pop": 7178
+},
+{
+"name": "Pignon",
+"lat": 19.33594,
+"lon": -72.11662,
+"pop": 6731
+},
+{
+"name": "Dame-Marie",
+"lat": 18.56107,
+"lon": -74.42167,
+"pop": 6036
+},
+{
+"name": "Sources Chaudes",
+"lat": 18.48392,
+"lon": -74.28673,
+"pop": 5544
+},
+{
+"name": "Milot",
+"lat": 19.60837,
+"lon": -72.21319,
+"pop": 5534
+},
+{
+"name": "Jean-Rabel",
+"lat": 19.85379,
+"lon": -73.19131,
+"pop": 5419
+},
+{
+"name": "Aquin",
+"lat": 18.27974,
+"lon": -73.39433,
+"pop": 5246
+},
+{
+"name": "Mayisad",
+"lat": 19.17607,
+"lon": -72.13958,
+"pop": 5204
+},
+{
+"name": "Dondon",
+"lat": 19.52734,
+"lon": -72.24337,
+"pop": 5029
+},
+{
+"name": "Thomassique",
+"lat": 19.08209,
+"lon": -71.83855,
+"pop": 4857
+},
+{
+"name": "Anse Rouge",
+"lat": 19.63382,
+"lon": -73.0553,
+"pop": 4437
+},
+{
+"name": "Borgne",
+"lat": 19.84507,
+"lon": -72.52349,
+"pop": 4288
+},
+{
+"name": "Pilate",
+"lat": 19.66745,
+"lon": -72.55229,
+"pop": 4227
+},
+{
+"name": "Plaisance",
+"lat": 19.59795,
+"lon": -72.46994,
+"pop": 4152
+},
+{
+"name": "Arcahaie",
+"lat": 19.81667,
+"lon": -72.91667,
+"pop": 4119
+},
+{
+"name": "Cabaret",
+"lat": 18.73582,
+"lon": -72.41929,
+"pop": 3951
+},
+{
+"name": "Chardonnière",
+"lat": 18.27484,
+"lon": -74.16613,
+"pop": 3930
+},
+{
+"name": "Port-à-Piment",
+"lat": 18.24963,
+"lon": -74.0971,
+"pop": 3819
+},
+{
+"name": "Limonade",
+"lat": 19.67014,
+"lon": -72.1243,
+"pop": 3810
+},
+{
+"name": "Ferrier",
+"lat": 19.61549,
+"lon": -71.77792,
+"pop": 3804
+},
+{
+"name": "Thomonde",
+"lat": 19.0173,
+"lon": -71.96235,
+"pop": 3696
+},
+{
+"name": "Acul du Nord",
+"lat": 19.68075,
+"lon": -72.31978,
+"pop": 3454
+},
+{
+"name": "Môle Saint-Nicolas",
+"lat": 19.80794,
+"lon": -73.37786,
+"pop": 3224
+},
+{
+"name": "Port-Margot",
+"lat": 19.7518,
+"lon": -72.43006,
+"pop": 3070
+},
+{
+"name": "Tiburon",
+"lat": 18.32589,
+"lon": -74.39598,
+"pop": 3054
+},
+{
+"name": "Cerca la Source",
+"lat": 19.16696,
+"lon": -71.79015,
+"pop": 2792
+},
+{
+"name": "Fonds Verrettes",
+"lat": 18.39566,
+"lon": -71.85634,
+"pop": 2789
+},
+{
+"name": "Corail",
+"lat": 18.56766,
+"lon": -73.88942,
+"pop": 2782
+},
+{
+"name": "Fond des Blancs",
+"lat": 18.27782,
+"lon": -73.12733,
+"pop": 2653
+},
+{
+"name": "Belle-Anse",
+"lat": 18.23768,
+"lon": -72.06638,
+"pop": 2611
+},
+{
+"name": "Plaine du Nord",
+"lat": 19.67707,
+"lon": -72.26969,
+"pop": 2492
+},
+{
+"name": "Thiotte",
+"lat": 18.24384,
+"lon": -71.84157,
+"pop": 2461
+},
+{
+"name": "Kotdefè",
+"lat": 18.18872,
+"lon": -73.00287,
+"pop": 2393
+},
+{
+"name": "Phaëton",
+"lat": 19.67525,
+"lon": -71.89691,
+"pop": 2297
+},
+{
+"name": "Les Irois",
+"lat": 18.4049,
+"lon": -74.4528,
+"pop": 2265
+},
+{
+"name": "Marmelade",
+"lat": 19.51736,
+"lon": -72.36133,
+"pop": 2184
+},
+{
+"name": "Petit Trou de Nippes",
+"lat": 18.52535,
+"lon": -73.50815,
+"pop": 2130
+},
+{
+"name": "Montòrganize",
+"lat": 19.40815,
+"lon": -71.78132,
+"pop": 2104
+},
+{
+"name": "Carice",
+"lat": 19.37795,
+"lon": -71.8303,
+"pop": 2104
+},
+{
+"name": "Koto",
+"lat": 18.20601,
+"lon": -74.04013,
+"pop": 2065
+},
+{
+"name": "Bombardopolis",
+"lat": 19.69142,
+"lon": -73.33769,
+"pop": 1974
+},
+{
+"name": "Torbeck",
+"lat": 18.16338,
+"lon": -73.80949,
+"pop": 1918
+},
+{
+"name": "Perches",
+"lat": 19.52201,
+"lon": -71.92323,
+"pop": 1889
+},
+{
+"name": "Dérac",
+"lat": 19.65476,
+"lon": -71.81451,
+"pop": 1855
+},
+{
+"name": "Chantal",
+"lat": 18.20169,
+"lon": -73.88957,
+"pop": 1848
+},
+{
+"name": "Moron",
+"lat": 18.56039,
+"lon": -74.25777,
+"pop": 1830
+},
+{
+"name": "Petite Rivière de Nippes",
+"lat": 18.47611,
+"lon": -73.23495,
+"pop": 1794
+},
+{
+"name": "Grande Saline",
+"lat": 19.26513,
+"lon": -72.76897,
+"pop": 1787
+},
+{
+"name": "Anse-à-Pitre",
+"lat": 18.05,
+"lon": -71.75,
+"pop": 1736
+},
+{
+"name": "Anse-à-Veau",
+"lat": 18.5011,
+"lon": -73.3449,
+"pop": 1731
+},
+{
+"name": "Marigot",
+"lat": 18.23167,
+"lon": -72.32289,
+"pop": 1698
+},
+{
+"name": "Baradères",
+"lat": 18.48255,
+"lon": -73.63884,
+"pop": 1666
+},
+{
+"name": "Roche-à-Bateau",
+"lat": 18.18182,
+"lon": -74.00345,
+"pop": 1662
+},
+{
+"name": "Baie de Henne",
+"lat": 19.66307,
+"lon": -73.20943,
+"pop": 1660
+},
+{
+"name": "Bahon",
+"lat": 19.46959,
+"lon": -72.11466,
+"pop": 1618
+},
+{
+"name": "Cayes-Jacmel",
+"lat": 18.2311,
+"lon": -72.39545,
+"pop": 1609
+},
+{
+"name": "Caracol",
+"lat": 19.69274,
+"lon": -72.01733,
+"pop": 1549
+},
+{
+"name": "Petite Anse",
+"lat": 19.63011,
+"lon": -73.15499,
+"pop": 1539
+},
+{
+"name": "Saint-Louis du Sud",
+"lat": 18.26241,
+"lon": -73.54603,
+"pop": 1528
+},
+{
+"name": "Ennery",
+"lat": 19.48342,
+"lon": -72.48537,
+"pop": 1511
+},
+{
+"name": "Chambellan",
+"lat": 18.55037,
+"lon": -74.31317,
+"pop": 1397
+},
+{
+"name": "Ranquitte",
+"lat": 19.41327,
+"lon": -72.08077,
+"pop": 1391
+},
+{
+"name": "Quartier Morin",
+"lat": 19.69696,
+"lon": -72.15712,
+"pop": 1299
+},
+{
+"name": "Les Abricots",
+"lat": 18.64901,
+"lon": -74.30786,
+"pop": 1245
+},
+{
+"name": "Fond Bassin Bleu",
+"lat": 19.79445,
+"lon": -72.79949,
+"pop": 1184
+},
+{
+"name": "Cavaillon",
+"lat": 18.29987,
+"lon": -73.65455,
+"pop": 1023
+},
+{
+"name": "Camp Perrin",
+"lat": 18.32648,
+"lon": -73.86734,
+"pop": 967
+},
+{
+"name": "Terre Neuve",
+"lat": 19.59946,
+"lon": -72.78088,
+"pop": 911
+},
+{
+"name": "L'Asile",
+"lat": 18.38398,
+"lon": -73.41435,
+"pop": 778
+},
+{
+"name": "Acul Samedi",
+"lat": 19.51881,
+"lon": -71.88214,
+"pop": 765
+},
+{
+"name": "Saint-Jean du Sud",
+"lat": 18.07611,
+"lon": -73.81254,
+"pop": 549
+},
+{
+"name": "Magasin",
+"lat": 19.63848,
+"lon": -73.17627,
+"pop": 5
+}
+]
